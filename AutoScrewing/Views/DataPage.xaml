@@ -199,7 +199,6 @@
                             Binding="{Binding Result}"
                             Width="80"/>
 
-                    
                 </DataGrid.Columns>
 
             </DataGrid>
